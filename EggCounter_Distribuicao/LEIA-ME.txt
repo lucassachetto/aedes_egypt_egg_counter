@@ -1,0 +1,53 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║              EGG COUNTER - MICROSCOPE POC                    ║
+║              Sistema de Contagem de Ovos                     ║
+╚══════════════════════════════════════════════════════════════╝
+
+📋 COMO USAR:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Execute o arquivo: EggCounter.exe
+
+2. A aplicação abrirá automaticamente (pode demorar alguns segundos
+   na primeira execução)
+
+3. Você pode:
+   • Usar uma câmera conectada ao computador
+   • Fazer upload de uma imagem para análise
+
+4. Ajuste os parâmetros de detecção conforme necessário
+
+
+⚙️ REQUISITOS DO SISTEMA:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Windows 10 ou superior (64-bit)
+• Mínimo 4GB de RAM
+• Câmera USB (opcional, apenas se for usar captura ao vivo)
+
+
+📁 ARQUIVOS INCLUÍDOS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• EggCounter.exe          - Aplicação principal
+• debug_images/          - Pasta para imagens de debug
+
+
+🐛 SOLUÇÃO DE PROBLEMAS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Se o Windows Defender bloquear: Clique em "Mais informações" 
+  e depois "Executar assim mesmo"
+
+• Se a câmera não funcionar: Verifique se está conectada e 
+  autorizada nas configurações do Windows
+
+• Para mais ajuda, consulte os arquivos de documentação
+
+
+📧 SUPORTE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Para reportar problemas ou sugestões, consulte o README.md
+
