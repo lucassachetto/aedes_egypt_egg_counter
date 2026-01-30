@@ -43,3 +43,7 @@ test_images/
 
 # Debug images
 debug_images/
+
+EggCounter_Distribuicao/
+
+*.spec
